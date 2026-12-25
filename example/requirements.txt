@@ -1,0 +1,7 @@
+# 课程环境使用 Python 3.12
+tensorcircuit-ng[cloud]==1.10.0
+numpy==2.5.5
+scipy==1.18.1
+matplotlib==3.11.2
+qiskit==2.6.2
+mthree==2.7.0
